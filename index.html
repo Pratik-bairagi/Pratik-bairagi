@@ -5,13 +5,13 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-206103165-1"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-71CTY7RK9J"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    gtag('config', 'UA-206103165-1');
+    gtag('config', 'G-71CTY7RK9J');
   </script>
   <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap">
@@ -35,6 +35,9 @@
   <title>Pratik Bairagi - Portfolio</title>
 
   <style>
+    /* Smooth scrolling between sections (single page) */
+    html { scroll-behavior: smooth; }
+
     /* Hide the mobile menu burger entirely */
     @media (max-width: 768px) {
       .nav_box .burger, #click { display: none !important; }
@@ -133,6 +136,329 @@
     .para_myskills p.description_skills {
       padding-bottom: 20px !important;
     }
+    /* 1. CONTACT ME title centered */
+    .section7 .contactme_title {
+      display: flex !important;
+      justify-content: center !important;
+      text-align: center !important;
+      width: 100% !important;
+    }
+    .section7 .contactme_title .text-wrapper {
+      display: inline-block !important;
+      float: none !important;
+      position: static !important;
+      margin: 0 auto !important;
+      transform: none !important;
+      text-align: center !important;
+    }
+
+    /* 2. BLOG CARDS: medium size */
+    .section6 .card-grid-space {
+      max-width: 330px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+    .section6 .card {
+      min-height: 300px !important;
+      height: auto !important;
+      padding: 18px !important;
+    }
+    .section6 .card h1 {
+      font-size: 1.2rem !important;
+      line-height: 1.35 !important;
+      margin-bottom: 6px !important;
+    }
+    .section6 .card p {
+      font-size: 0.82rem !important;
+      line-height: 1.6 !important;
+      margin-bottom: 8px !important;
+    }
+    .section6 .card .tag {
+      font-size: 0.72rem !important;
+      padding: 2px 6px !important;
+    }
+
+    /* 3. HERO top margin reduced (adjust the 20px if you want more/less) */
+    .section1 {
+      margin-top: 0 !important;
+      padding-top: 20px !important;
+      min-height: auto !important;
+      height: auto !important;
+    }
+    .section1 .animated_title {
+      margin-top: 0 !important;
+    }
+
+    /* 4. Resume button below Experience section */
+    .resume_center {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      margin: 30px 0 50px;
+    }
+    .resume_center a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 32px;
+      border-radius: 30px;
+      background: #34A853;
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      font-family: 'Poppins', sans-serif;
+      transition: transform .2s, background .2s;
+    }
+    .resume_center a:hover {
+      background: #7FBC00;
+      transform: translateY(-2px);
+    }
+
+    /* Blog cards: centered 3-column grid, no overflow */
+    .section6 { overflow-x: hidden !important; }
+    .section6 .cards-wrapper {
+      display: grid !important;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 330px)) !important;
+      justify-content: center !important;
+      gap: 40px !important;
+      width: 100% !important;
+      max-width: 1100px !important;
+      margin: 0 auto !important;
+      padding: 0 20px !important;
+      box-sizing: border-box !important;
+    }
+    .section6 .card-grid-space {
+      width: 100% !important;
+      max-width: 330px !important;
+      margin: 0 auto !important;
+      padding: 0 !important;
+    }
+    .section6 .card { width: 100% !important; box-sizing: border-box !important; }
+
+    /* Center My Work Experience title */
+    .section5 .mywork {
+      display: block !important;
+      text-align: center !important;
+      width: 100% !important;
+      margin: 0 auto !important;
+    }
+
+    /* Unified heading underline (same style as "About me"): underline = width of the text */
+    .section4 .myskills .line,
+    .section6 .blogs .line,
+    .section7 .contactme_title .line { display: none !important; }
+
+    .section4 .myskills .letters,
+    .section6 .blogs .letters,
+    .section7 .contactme_title .letters {
+      display: inline-block !important;
+      padding-bottom: 8px !important;
+      border-bottom: 5px solid currentColor !important;
+    }
+    .section7 .contactme_title .letters { border-bottom-color: #7FBC00 !important; }
+
+    .section5 .mywork {
+      display: table !important;
+      width: auto !important;
+      margin: 0 auto !important;
+      padding: 0 0 8px !important;
+      border-bottom: 5px solid currentColor !important;
+    }
+
+    /* Study material cards: 4 per row on desktop */
+    .section6 .cards-wrapper {
+      grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      max-width: 1250px !important;
+      gap: 28px !important;
+    }
+    .section6 .card-grid-space { max-width: 290px !important; }
+    .section6 .card { min-height: 270px !important; }
+    .section6 .card h1 { font-size: 1.1rem !important; }
+    @media (max-width: 1100px) {
+      .section6 .cards-wrapper { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    }
+    @media (max-width: 640px) {
+      .section6 .cards-wrapper { grid-template-columns: minmax(0, 1fr) !important; }
+    }
+
+    /* Notes search + subject filter */
+    .notes-toolbar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin: 10px auto 30px;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+    #notes-search {
+      width: 100%;
+      max-width: 420px;
+      padding: 11px 20px;
+      border: 2px solid #34A853;
+      border-radius: 30px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+      box-sizing: border-box;
+    }
+    #notes-search:focus { border-color: #4285F4; }
+    .notes-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .notes-filters button {
+      padding: 6px 18px;
+      border: 2px solid #34A853;
+      border-radius: 20px;
+      background: #fff;
+      color: #34A853;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background .2s, color .2s;
+    }
+    .notes-filters button:hover,
+    .notes-filters button.active { background: #34A853; color: #fff; }
+    .notes-count { margin: 0; font-size: 0.85rem; color: #777; font-family: 'Poppins', sans-serif; }
+
+    /* Cards without an image: coloured background so the white text is visible */
+    .section6 .card.no-img:not(:hover) { background: linear-gradient(135deg, #34A853, #4285F4) !important; }
+    .section6 .card.no-img.c1:not(:hover) { background: linear-gradient(135deg, #4285F4, #01A6F0) !important; }
+    .section6 .card.no-img.c2:not(:hover) { background: linear-gradient(135deg, #F34F1C, #FBBC05) !important; }
+    .section6 .card.no-img.c3:not(:hover) { background: linear-gradient(135deg, #7FBC00, #34A853) !important; }
+    .section6 .card.no-img:not(:hover) h1,
+    .section6 .card.no-img:not(:hover) p { color: #fff !important; }
+
+    /* Remove the moving yellow highlight behind the active project card */
+    .section5 .item-bg { display: none !important; }
+
+    /* My Work Experience title: truly centered, underline under the text only */
+    .section5 .mywork {
+      display: flex !important;
+      justify-content: center !important;
+      align-self: stretch !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 auto !important;
+      padding: 0 !important;
+      border: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      float: none !important;
+      text-indent: 0 !important;
+      box-sizing: border-box !important;
+    }
+    .section5 .mywork .mywork_text {
+      display: inline-block;
+      padding-bottom: 8px;
+      border-bottom: 5px solid currentColor;
+    }
+
+    /* Project cards are no longer links */
+    .section5 .project__item { cursor: default !important; text-decoration: none; }
+
+    /* Experience cards: fit longer titles/text */
+    .section5 .project__title { font-size: 1.15rem !important; line-height: 1.35 !important; }
+    .section5 .project__txt { font-size: 0.9rem !important; line-height: 1.6 !important; }
+
+    /* Notes: dropdowns, show-more button, tag wrapping */
+    .notes-selects { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .notes-selects select {
+      padding: 8px 16px;
+      border: 2px solid #34A853;
+      border-radius: 20px;
+      background: #fff;
+      color: #34A853;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      outline: none;
+      cursor: pointer;
+    }
+    .notes-more { display: flex; justify-content: center; margin: 35px 0 10px; }
+    .notes-more button {
+      padding: 11px 34px;
+      border: 0;
+      border-radius: 30px;
+      background: #34A853;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+    }
+    .notes-more button:hover { background: #7FBC00; transform: translateY(-2px); }
+    .section6 .card .tags { display: flex !important; flex-wrap: wrap !important; gap: 5px !important; }
+    .section6 .card .tag { white-space: nowrap; }
+
+    /* Achievements section: badges */
+    .section5 { height: auto !important; min-height: 0 !important; padding-bottom: 0 !important; margin-bottom: 0 !important; }
+    .resume_center { margin: 30px 0 10px !important; }
+    .section6 { margin-top: 0 !important; padding-top: 60px !important; }
+
+    .achievements { padding: 40px 20px 90px; margin: 0; box-sizing: border-box; position: relative; z-index: 1; clear: both; }
+    .achievements .achievements_title {
+      display: flex; justify-content: center; width: 100%;
+      margin-bottom: 55px;
+      font-size: 3rem; font-weight: 700;
+      font-family: 'Poppins', sans-serif; color: #F34F1C;
+    }
+    @media (max-width: 768px) { .achievements .achievements_title { font-size: 2rem; } }
+    .achievements .achv_text { display: inline-block; padding-bottom: 8px; border-bottom: 5px solid currentColor; text-align: center; }
+
+    .achv_grid {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 50px 28px;
+      max-width: 1250px;
+      margin: 0 auto;
+    }
+    .achv_badge { flex: 0 0 calc((100% - 4 * 28px) / 5); min-width: 0; }
+    @media (max-width: 1100px) { .achv_badge { flex-basis: calc((100% - 2 * 28px) / 3); } }
+    @media (max-width: 700px) { .achv_badge { flex-basis: calc((100% - 28px) / 2); } }
+    @media (max-width: 480px) { .achv_badge { flex-basis: 100%; } }
+
+    .achv_badge { text-align: center; font-family: 'Poppins', sans-serif; }
+    .badge_float { animation: achvFloat 4s ease-in-out infinite; animation-delay: var(--d); }
+    @keyframes achvFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes achvSpin { to { transform: rotate(360deg); } }
+    @keyframes achvShine { from { left: -120%; } to { left: 160%; } }
+
+    .badge_medal {
+      position: relative; width: 140px; height: 140px; margin: 0 auto;
+      transition: transform .3s;
+      filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .22));
+    }
+    .badge_medal::before {
+      content: ''; position: absolute; inset: 0; border-radius: 50%;
+      background: conic-gradient(var(--c), #fff, var(--c), #fff, var(--c));
+      animation: achvSpin 6s linear infinite;
+    }
+    .badge_core {
+      position: absolute; inset: 8px; border-radius: 50%; overflow: hidden;
+      background: radial-gradient(circle at 30% 25%, #fff 0%, #fff 45%, #f1f1f1 100%);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--c); font-size: 3rem;
+      box-shadow: inset 0 0 0 4px var(--c);
+    }
+    .badge_core::after {
+      content: ''; position: absolute; top: 0; left: -120%; width: 55%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .9), transparent);
+      transform: skewX(-20deg);
+    }
+    .badge_core i { transition: transform .3s; }
+    .achv_badge:hover .badge_medal { transform: scale(1.08); }
+    .achv_badge:hover .badge_medal::before { animation-duration: 1.5s; }
+    .achv_badge:hover .badge_core::after { animation: achvShine .9s; }
+    .achv_badge:hover .badge_core i { transform: rotate(-12deg) scale(1.12); }
+
+    .badge_ribbon {
+      position: relative; display: inline-block; margin-top: -16px; padding: 8px 30px;
+      background: var(--c); color: #fff; font-weight: 600; font-size: .95rem;
+      clip-path: polygon(0 0, 100% 0, 94% 50%, 100% 100%, 0 100%, 6% 50%);
+    }
+    .achv_badge p { margin: 16px 6px 0; font-size: .85rem; line-height: 1.65; color: #444; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .badge_float, .badge_medal::before { animation: none; }
+    }
   </style>
 </head>
 
@@ -140,27 +466,6 @@
 
   <div class="cursor-dot-outline"></div>
   <div class="cursor-dot"></div>
-
-    <!-- Top bar with logo and resume download button -->
-    <nav class="nav_box" data-aos="fade-down" data-aos-duration="700">
-      <div class="logo">
-        <a href="index.html"><img src="assets/images/logo.png" alt="Portfolio Logo"></a>
-      </div>
-      <input type="checkbox" id="click">
-      <label for="click" class="burger">
-        <i class="fas fa-bars" aria-hidden="true"></i>
-      </label>
-      <div class="nav_links">
-       <a href="assets/html/about.html">About</a>
-       <a href="#skills">Skills</a>
-       <a href="assets/html/work.html">Experience</a>
-       <a href="assets/html/blog.html">Blogs</a>
-       <a href="assets/html/contact.html">Contact</a>
-       <a href="assets/Resume.pdf" target="_blank" class="buttonDownload" download title="Download Resume" aria-label="Download Resume">
-          <span>Resume</span> <i class="fas fa-download" aria-hidden="true"></i> 
-        </a>
-      </div>
-    </nav>
 
     <div class="section1">
         <div class="animated_title">
@@ -252,7 +557,7 @@
           My expertise lies in the intersection of Cloud Systems and Quantum Computing, 
           where I focus on deconstructing intricate problems into elegant, efficient, and teachable solutions. 
           I am driven by the belief that great code should be as structured as it is beautiful, 
-          a philosophy I bring to both my research and my students. <span class="code_sym"><i class="fas fa-code" aria-hidden="true"></i></span></i><br><br>
+          a philosophy I bring to both my research and my students. <span class="code_sym"><i class="fas fa-code" aria-hidden="true"></i></span><br><br>
           When I am not Teaching, you'll find me exploring new horizons and traveling.
           <br><br>
           And these are the Subjects I am familiar with <span><i class="fas fa-arrow-circle-right" aria-hidden="true"></i></span>
@@ -262,7 +567,7 @@
           My expertise lies in the intersection of Cloud Systems and Quantum Computing, 
           where I focus on deconstructing intricate problems into elegant, efficient, and teachable solutions. 
           I am driven by the belief that great code should be as structured as it is beautiful, 
-          a philosophy I bring to both my research and my students. <span class="code_sym"><i class="fas fa-code" aria-hidden="true"></i></span></i><br><br>
+          a philosophy I bring to both my research and my students. <span class="code_sym"><i class="fas fa-code" aria-hidden="true"></i></span><br><br>
           When I am not Teaching, you'll find me exploring new horizons and traveling.
           <br><br>
           And these are the Tech I am familiar with <span><i class="fas fa-arrow-circle-down" aria-hidden="true"></i></span>
@@ -309,7 +614,7 @@
       <p class="description_skills">I am an educator with over 5 years of teaching experience across university, college, and institute levels. I hold an MCA and a BSc degree, and I am proudly UGC NET qualified during my master in first attempt.<br><br>
         My core passion lies in academia and research. I specialize in breaking down complex technical subjects into digestible knowledge for my students. Beyond the standard computer science curriculum, I am deeply involved in exploring and teaching advanced paradigms like Quantum Computing and Cloud Systems.<br><br>
         Whether it's inside the classroom or mentoring students for competitive coding, I believe in structured learning and impactful teaching. <i class="fas fa-graduation-cap" aria-hidden="true"></i><br><br>
-        Visit my <a class="myskill_links" href="#" target="_blank">LinkedIn</a> profile for more details or just <a class="myskill_links" href="assets/html/contact.html">contact</a> me.
+        Visit my <a class="myskill_links" href="https://www.linkedin.com/in/pratik-bairagi-443551213" target="_blank">LinkedIn</a> profile for more details or just <a class="myskill_links" href="#contact">contact</a> me.
       </p>
     </div>
   </div>
@@ -317,99 +622,81 @@
 
   <div class="section5" id="work">
     <div class="content5">
-      <div data-aos="fade-right" data-aos-once="true" class="mywork">My Work Experience</div>
+      <div data-aos="fade-right" data-aos-once="true" class="mywork"><span class="mywork_text">My Work Experience</span></div>
       <div data-aos="fade-up" data-aos-once="true" class="wrapper">
         <div class="item-bg"></div>
         <div class="project-slider">
           <div class="project-slider__wrp swiper-wrapper">
             <div class="project-slider__item swiper-slide">
-              <a href="https://github.com/Pratik-bairagi" target="_blank" class="project__item">
+              <div class="project__item">
                 <div class="project__title">
-                  Portfolio Website
+                  Assistant Professor - Mewar University NAAC 'A' Grade
                 </div>
                 <p class="project__txt">
-                  This project is my own portfolio website which I created using HTML, CSS and JavaScript. I have used
-                  many JavaScript libraries for animation and cool effects.
+                  Taught core Computer Science subjects across B.Tech, M.Tech, MCA, BCA, M.Sc., and B.Sc. programs, mentoring students through practical labs, software projects, and exam preparation.
                 </p>
                 <div class="project__img">
-                  <img src="assets/images/logo bg.png" alt="project">
+                  <img src="assets/images/mewar.png" alt="Assistant Professor - Mewar University NAAC 'A' Grade">
                 </div>
-              </a>
+              </div>
             </div>
 
             <div class="project-slider__item swiper-slide">
-              <a href="https://github.com/Pratik-bairagi" target="_blank" class="project__item">
+              <div class="project__item">
                 <div class="project__title">
-                  Weather App
+                  Assistant Professor - RNT Group of Colleges AICTE Approved
                 </div>
                 <p class="project__txt">
-                  This is a simple JavaScript project to tell the weather of your current location or the city entered.
-                  It uses OpenWeatherMap and OpenCageData APIs.
+                  Empowering rural-area BCA, MCA, and B.Sc. students with accessible Computer Science lectures and practical coding labs, while serving as SWAYAM-NPTEL SPOC (LC 7724), NDLI Club Coordinator, and institutional Website Administrator.
                 </p>
                 <div class="project__img">
-                  <img src="assets/images/weatherapp.png" alt="project">
+                  <img src="assets/images/rnt.jpg" alt="Assistant Professor - RNT Group of Colleges AICTE Approved">
                 </div>
-              </a>
+              </div>
             </div>
 
             <div class="project-slider__item swiper-slide">
-              <a href="https://github.com/Pratik-bairagi" target="_blank" class="project__item">
+              <div class="project__item">
                 <div class="project__title">
-                  Hulu Clone Project
+                  SPOC - NPTEL, LC ID 7724 RNT PG College
                 </div>
                 <p class="project__txt">
-                  This is the Hulu Clone Project made from HTML, CSS and JavaScript. This project
-                  consists the front-end part of Hulu website.
+                  Spearheaded institutional adoption of SWAYAM-NPTEL courses, organizing campus awareness drives and guiding students and faculty through national certification programs.
                 </p>
                 <div class="project__img">
-                  <img src="assets/images/hulu.jpg" alt="project">
+                  <img src="assets/images/NPTEL.jpg" alt="SPOC - NPTEL, LC ID 7724 RNT PG College">
                 </div>
-              </a>
+              </div>
             </div>
 
             <div class="project-slider__item swiper-slide">
-              <a href="https://github.com/Pratik-bairagi" target="_blank" class="project__item">
+              <div class="project__item">
                 <div class="project__title">
-                  Mini C++ Projects
+                  Publication: DOI: 10.58257/IJPREMS42668 Impact Factor: 7.001
                 </div>
                 <p class="project__txt">
-                  These are simple C++ projects made with OpenCV library which includes processing images, 
-                  videos, webcam feed, shapes, colors, faces, and vehicle number plates.
+                  Bairagi, P. (2025). Quantum Superposition and Advaita Vedanta: Bridging Quantum Computing with Non-Dual Indian Philosophy. International Journal of Progressive Research in Engineering Management and Science (IJPREMS), Vol. 05, Issue 06
                 </p>
                 <div class="project__img">
-                  <img src="assets/images/mini-c++.png" alt="project">
+                  <img src="assets/images/IJPREMS.png" alt="Publication: DOI: 10.58257/IJPREMS42668 Impact Factor: 7.001">
                 </div>
-              </a>
+              </div>
             </div>
 
             <div class="project-slider__item swiper-slide">
-              <a href="https://github.com/Pratik-bairagi" target="_blank" class="project__item">
+              <div class="project__item">
                 <div class="project__title">
-                  Flappy Bird
+                  Publication: 8085 Microprocessor Lab Manual ISBN-13: 979-8196613135
                 </div>
                 <p class="project__txt">
-                  This is a simple Flappy Bird game made with Kaboom.js. 
-                  Initially the game was coded on Replit, so checkout that game directly here.
+                  Master the 8085 Microprocessor with Hands-On Assembly Language Programming! Bridging the gap between theoretical computer architecture and practical execution.
                 </p>
                 <div class="project__img">
-                  <img src="assets/images/flappy.jpg" alt="project">
+                  <img src="assets/images/8085 Book.png" alt="Publication: 8085 Microprocessor Lab Manual ISBN-13: 979-8196613135">
                 </div>
-              </a>
+              </div>
             </div>
 
-            <div class="project-slider__item swiper-slide">
-              <a href="https://github.com/Pratik-bairagi" target="_blank" class="project__item">
-                <div class="project__title">
-                  MsgByte - Chat App
-                </div>
-                <p class="project__txt">
-                  Realtime chat app with websockets using HTML, CSS, Node.js, Express and Socket.io with Vanilla JS on the frontend with a custom UI.
-                </p>
-                <div class="project__img">
-                  <img src="assets/images/msgbyte.png" alt="project">
-                </div>
-              </a>
-            </div>
 
           </div>
 
@@ -437,11 +724,12 @@
         </div>
       </div>
     </div>
-    <div data-aos="fade-right" data-aos-once="true" class="learn_more">
-      <div class="learn_btn">
-          <a href="assets/html/work.html" target="_self" class="buttonLearn">Learn More</a>
-      </div>
-   </div>
+
+    <div class="resume_center">
+      <a href="assets/Resume.pdf" target="_blank" download>
+        <span>Download Resume</span> <i class="fas fa-download" aria-hidden="true"></i>
+      </a>
+    </div>
 
     <svg hidden="hidden">
       <defs>
@@ -466,96 +754,70 @@
     <div data-aos="fade-right" data-aos-duration="700" data-aos-once="true" class="blogs">
       <span class="text-wrapper">
         <span class="line line1"></span>
-        <span class="letters">Blogs</span>
+        <span class="letters">Study Material</span>
       </span>
     </div>
 
-    <div class="cards-wrapper">
-      
-      <div data-aos="fade-right" data-aos-duration="700" data-aos-once="true" class="card-grid-space">
-        <a class="card" href="#" target="_blank" style="--bg-img: url('https://res.cloudinary.com/practicaldev/image/fetch/s--XHaJcGyA--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/jksw6fr46e8ieuafqy0y.png')">
-          <div>
-            <h1>Biggest underrated resources for programmers</h1>
-            <p>When learning CS, there are some useful sites you must know…</p>
-            <div class="tags">
-              <div class="tag">#coding</div>
-              <div class="tag">#resources</div>
-            </div>
-          </div>
-        </a>
+    <div class="notes-toolbar">
+      <input type="search" id="notes-search" placeholder="Search notes by title or topic..." aria-label="Search notes">
+      <div class="notes-selects">
+        <select id="notes-subject" aria-label="Filter by subject"></select>
+        <select id="notes-type" aria-label="Filter by type"></select>
+        <select id="notes-year" aria-label="Filter by year"></select>
+      </div>
+      <p class="notes-count" id="notes-count"></p>
+    </div>
+    <div class="cards-wrapper" id="notes-grid"></div>
+    <div class="notes-more"><button type="button" id="notes-more">Show more</button></div>
+  </div>
+
+  <div class="achievements" id="achievements">
+    <div class="achievements_title" data-aos="fade-right" data-aos-once="true">
+      <span class="achv_text">Achievements</span>
+    </div>
+    <div class="achv_grid">
+
+      <div class="achv_badge" style="--c:#4285F4;--d:0s" data-aos="zoom-in" data-aos-once="true">
+        <div class="badge_float">
+          <div class="badge_medal"><div class="badge_core"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div></div>
+          <div class="badge_ribbon">UGC NET Qualified</div>
+          <p>Qualified the University Grants Commission National Eligibility Test (NET) in the first attempt during my master's degree.</p>
+        </div>
       </div>
 
-      <div data-aos="fade-down" data-aos-duration="700" data-aos-once="true" class="card-grid-space">
-        <a class="card" href="#" target="_blank" style="--bg-img: url('https://res.cloudinary.com/practicaldev/image/fetch/s--LaKv9vTT--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/1bphaogg153kt0o5f0x5.jpg')">
-          <div>
-            <h1>3 Ways to restore your deleted files</h1>
-            <p>We're talking about accidentally deleting important files …</p>
-            <div class="tags">
-              <div class="tag">#backup</div>
-              <div class="tag">#windows</div>
-            </div>
-          </div>
-        </a>
+      <div class="achv_badge" style="--c:#F5A800;--d:.4s" data-aos="zoom-in" data-aos-delay="150" data-aos-once="true">
+        <div class="badge_float">
+          <div class="badge_medal"><div class="badge_core"><i class="fas fa-award" aria-hidden="true"></i></div></div>
+          <div class="badge_ribbon">IFERP Member</div>
+          <p>Member of the Institute for Engineering Research and Publication (IFERP), a professional body for engineers, researchers and academicians.</p>
+        </div>
       </div>
 
-      <div data-aos="fade-up" data-aos-duration="700" data-aos-once="true"  class="card-grid-space">
-        <a class="card" href="#" target="_blank" style="--bg-img: url('https://res.cloudinary.com/practicaldev/image/fetch/s--6oNTZ-pM--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/6yqdaskx5u05oozot0d2.jpg')">
-          <div>
-            <h1>How to setup a clean laptop</h1>
-            <p>Alright so, last week I had to wipe this laptop…</p>
-            <div class="tags">
-              <div class="tag">#ui</div>
-              <div class="tag">#windows</div>
-            </div>
-          </div>
-        </a>
+      <div class="achv_badge" style="--c:#34A853;--d:.8s" data-aos="zoom-in" data-aos-delay="300" data-aos-once="true">
+        <div class="badge_float">
+          <div class="badge_medal"><div class="badge_core"><i class="fas fa-globe" aria-hidden="true"></i></div></div>
+          <div class="badge_ribbon">IAENG Member</div>
+          <p>Member of the International Association of Engineers (IAENG), an international community for engineers and computer scientists.</p>
+        </div>
       </div>
 
-      <div data-aos="fade-left" data-aos-duration="700" data-aos-once="true" class="card-grid-space">
-        <a class="card" href="#" target="_blank" style="--bg-img: url('https://res.cloudinary.com/practicaldev/image/fetch/s--ReJptHiH--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/d8eo1zzcwdnapkx8o3te.png')">
-          <div>
-            <h1>Animated text sphere in JavaScript using TagCloud.js</h1>
-            <p>I needed a sphere of rotating words for one of my projects…</p>
-            <div class="tags">
-              <div class="tag">#javascript</div>
-              <div class="tag">#webdev</div>
-            </div>
-          </div>
-        </a>
+      <div class="achv_badge" style="--c:#EA4335;--d:1.2s" data-aos="zoom-in" data-aos-delay="450" data-aos-once="true">
+        <div class="badge_float">
+          <div class="badge_medal"><div class="badge_core"><i class="fas fa-id-card" aria-hidden="true"></i></div></div>
+          <div class="badge_ribbon">Vidwan Profile</div>
+          <p>Registered in Vidwan, the national database of academicians and researchers maintained by INFLIBNET and the Ministry of Education.</p>
+        </div>
       </div>
 
-      <div data-aos="fade-up" data-aos-duration="700" data-aos-once="true" class="card-grid-space">
-        <a class="card" href="#" target="_blank" style="--bg-img: url('https://res.cloudinary.com/practicaldev/image/fetch/s--P3vlL3Ax--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/y28jmywztful8o7gzup5.png')">
-          <div>
-            <h1>How to add a Pre-loader in your webpage</h1>
-            <p>Essentially, pre-loaders (also known as loaders) are…</p>
-            <div class="tags">
-              <div class="tag">#javascript</div>
-              <div class="tag">#webdev</div>
-            </div>
-          </div>
-        </a>
-      </div>
-
-      <div data-aos="fade-left" data-aos-duration="700" data-aos-once="true" class="card-grid-space">
-        <a class="card" href="#" target="_blank" style="--bg-img: url('https://res.cloudinary.com/practicaldev/image/fetch/s--eYQRoQ7a--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/2xeo8xi5c9si2mssh963.jpg')">
-          <div>
-            <h1>Better Performance Tips for Gaming Laptops</h1>
-            <p>Over the past few years, gaming laptops have become cheaper…</p>
-            <div class="tags">
-              <div class="tag">#gaming</div>
-              <div class="tag">#windows</div>
-            </div>
-          </div>
-        </a>
+      <div class="achv_badge" style="--c:#8E44AD;--d:1.6s" data-aos="zoom-in" data-aos-delay="600" data-aos-once="true">
+        <div class="badge_float">
+          <div class="badge_medal"><div class="badge_core"><i class="fas fa-book-open" aria-hidden="true"></i></div></div>
+          <div class="badge_ribbon">Published Author</div>
+          <p>Author of books sold internationally, including the 8085 Microprocessor Lab Manual (ISBN-13: 979-8196613135).</p>
+        </div>
       </div>
 
     </div>
-    <div data-aos="fade-right" data-aos-once="true" class="read_more">
-      <div class="read_btn">
-          <a href="assets/html/blog.html" target="_self" class="buttonRead">Read More</a>     
-      </div>
-   </div>
   </div>
 
   <div class="section7" id="contact">
@@ -624,7 +886,6 @@
             </div>
                <input type="hidden" name="_captcha" value="false">
                <input type="hidden" name="_template" value="box">
-               <input type="hidden" name="_next" value="https://pratik-bairagi.github.io/Pratik-bairagi/assets/html/thankyou.html">
                <input type="hidden" name="_url" value="https://pratik-bairagi.github.io/Pratik-bairagi/">
           </form>
         </div>
@@ -652,18 +913,9 @@
         <li>
           <a href="https://www.instagram.com/ll_pratik.bairagi_ll?igsh=M29kc2dqODFobGU3" target="_blank"><i class="fab fa-instagram icon"></i></a>
         </li>
-        <li>
-          <a href="#" target="_blank"><i class="fab fa-dev icon"></i></a>
-        </li>
       </ul>
     </div>
 </div>
- <div data-aos="fade-right" data-aos-once="true" class="download_cv">
-    <p class="downloadcv_text">Download my Resume here</p>
-    <div class="download_btn">
-        <a href="/Pratik-bairagi/assets/Resume.pdf" target="_blank" class="buttonDownload" download>Download</a>
-    </div>
- </div>
   </div>
 
   </div>
@@ -686,6 +938,97 @@
   <script src="assets/js/section5.js"></script>
   <script src="assets/js/section6.js"></script>
   <script src="assets/js/section7.js"></script>
+  <script src="assets/js/notes.js"></script>
+  <script>
+    // Study material: search + subject chips + type/year dropdowns + "Show more" paging
+    (function () {
+      var PAGE = 4; // cards shown at first, and added per click of "Show more"
+      var grid = document.getElementById('notes-grid');
+      var box = document.getElementById('notes-search');
+      var subjSel = document.getElementById('notes-subject');
+      var count = document.getElementById('notes-count');
+      var typeSel = document.getElementById('notes-type');
+      var yearSel = document.getElementById('notes-year');
+      var moreBtn = document.getElementById('notes-more');
+      if (!grid || typeof NOTES === 'undefined') return;
+
+      var shown = PAGE;
+      var subjects = [], types = [], years = [];
+
+      NOTES.forEach(function (n) {
+        n.subject = n.subject || (n.tags && n.tags[0]) || 'General';
+        n.year = String(n.year || ((n.tags || []).filter(function (t) { return /^(19|20)\d\d$/.test(t); })[0]) || ((n.title || '').match(/(19|20)\d\d/) || [''])[0]);
+        if (subjects.indexOf(n.subject) < 0) subjects.push(n.subject);
+        if (n.type && types.indexOf(n.type) < 0) types.push(n.type);
+        if (n.year && years.indexOf(n.year) < 0) years.push(n.year);
+      });
+      years.sort().reverse();
+      subjects.sort();
+
+      function fillSelect(sel, label, items) {
+        if (!items.length) { sel.style.display = 'none'; return; }
+        sel.innerHTML = '<option value="">' + label + '</option>';
+        items.forEach(function (v) {
+          var o = document.createElement('option'); o.value = v; o.textContent = v; sel.appendChild(o);
+        });
+      }
+      fillSelect(subjSel, 'All subjects', subjects);
+      fillSelect(typeSel, 'All types', types);
+      fillSelect(yearSel, 'All years', years);
+
+      function card(n) {
+        var wrap = document.createElement('div');
+        wrap.className = 'card-grid-space';
+        var a = document.createElement('a');
+        a.className = 'card';
+        a.href = n.file;
+        a.target = '_blank';
+        if (n.file && n.file.indexOf('http') !== 0) a.setAttribute('download', '');
+        if (n.image) a.style.setProperty('--bg-img', "url('" + n.image + "')");
+        else a.classList.add('no-img', 'c' + (subjects.indexOf(n.subject) % 4));
+        var inner = document.createElement('div');
+        var h = document.createElement('h1'); h.textContent = n.title;
+        var p = document.createElement('p'); p.textContent = n.desc || '';
+        var tags = document.createElement('div'); tags.className = 'tags';
+        (n.tags || []).forEach(function (t) {
+          var d = document.createElement('div'); d.className = 'tag'; d.textContent = '#' + t;
+          tags.appendChild(d);
+        });
+        inner.appendChild(h); inner.appendChild(p); inner.appendChild(tags);
+        a.appendChild(inner); wrap.appendChild(a);
+        return wrap;
+      }
+
+      function render() {
+        var q = box.value.trim().toLowerCase();
+        var list = NOTES.filter(function (n) {
+          var text = (n.title + ' ' + (n.desc || '') + ' ' + (n.tags || []).join(' ') + ' ' + n.subject + ' ' + n.year).toLowerCase();
+          return (!subjSel.value || n.subject === subjSel.value) &&
+                 (!typeSel.value || n.type === typeSel.value) &&
+                 (!yearSel.value || n.year === yearSel.value) &&
+                 text.indexOf(q) > -1;
+        });
+        grid.innerHTML = '';
+        if (!list.length) {
+          grid.innerHTML = '<p style="text-align:center;grid-column:1/-1">No notes found.</p>';
+        } else {
+          list.slice(0, shown).forEach(function (n) { grid.appendChild(card(n)); });
+        }
+        var visible = Math.min(shown, list.length);
+        count.textContent = list.length ? 'Showing ' + visible + ' of ' + list.length + (list.length === 1 ? ' note' : ' notes') : '';
+        moreBtn.parentNode.style.display = list.length > shown ? 'flex' : 'none';
+      }
+
+      function reset() { shown = PAGE; render(); }
+
+      box.addEventListener('input', reset);
+      subjSel.addEventListener('change', reset);
+      typeSel.addEventListener('change', reset);
+      yearSel.addEventListener('change', reset);
+      moreBtn.addEventListener('click', function () { shown += PAGE; render(); });
+      render();
+    })();
+  </script>
 </body>
 
 </html>
